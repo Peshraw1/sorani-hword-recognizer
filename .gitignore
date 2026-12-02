@@ -1,0 +1,14 @@
+# trained weights are distributed as release assets, not in git
+weights/*.pt
+weights/*.part
+# the word list is built locally from the dataset manifest (see lexicon/README.md)
+lexicon/*.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+*.csv
+!tests/*.csv
+.venv/
+venv/
+.idea/
+.vscode/
